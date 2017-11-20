@@ -20,6 +20,10 @@
 * Mocking: Moq.
 * Database: Sql Server
 
+Angular offers a very clean way to create modular code. 
+Option to use JS in OO or FS (RxJx)
+Its backed by power full scaffolding tool
+Use of Typescript adds the benefit of type safety
 
 ### Assumptions:
 No Cache layer
