@@ -21,15 +21,15 @@
 * Database: Sql Server
 
 Angular offers a very clean way to create modular code. 
-Option to use JS in OO or FS (RxJx)
-Its backed by power full scaffolding tool
-Use of Typescript adds the benefit of type safety
+* Option to use JS in OO or FS (RxJx)
+* Its backed by power full scaffolding tool
+* Use of Typescript adds the benefit of type safety
 
 ### Assumptions:
-No Cache layer
-Basic Exception handling
-No Validations for input field. If no filter is provided system will fetch all the Providers.
-No ORM ( Plain old ADO.NET)
+* No Cache layer
+* Basic Exception handling
+* No Validations for input field. If no filter is provided system will fetch all the Providers.
+* Dapper micro ORM
 
 ### Implementation:
 * Preferred a value picker over a text field for states (ideally should have been in a separate service driven out of cache)
